@@ -13,3 +13,9 @@ Adding/Adapt wiki pages via the online interface or you can work with a text edi
 
 ## Sample 
 https://github.com/Netflix/Hystrix/wiki#what
+
+***
+# More Information - Links
+https://help.github.com/  
+https://help.github.com/categories/wiki/  
+https://help.github.com/categories/writing-on-github/
