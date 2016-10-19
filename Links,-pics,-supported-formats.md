@@ -9,6 +9,7 @@ Syntax: \!\[Link Text](URL)
 
 ### Linking to images in a repository
 Syntax: \[\[URL]]
+https://github.com/MichaelaStauner/myproject/tree/firstBranch/pics
 f.e. \[\[https://github.com/MichaelaStauner/myproject/blob/firstBranch/pics/git_logo.png]]
 
 [[https://github.com/MichaelaStauner/myproject/blob/firstBranch/pics/git_logo.png]]
