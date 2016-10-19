@@ -8,3 +8,8 @@ Other options: RST, Textile, RDoc, Pod, Org-mode, Media Wiki, Creole, AsciiDoc
 
 ### Editing wiki
 Adding/Adapt wiki pages via the online interface or you can work with a text editor offline and simply push your changes.
+
+***
+
+## Sample 
+https://github.com/Netflix/Hystrix/wiki#what
