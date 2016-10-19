@@ -45,24 +45,66 @@ Use `git status` to list all new or modified files that haven't yet been committ
 - [ ] checkbox 4
 
 #### Mentionin users and teams
-mention user or team on GitHub by typing @ plus username or team name to trigger a notification:
-@miiichl
+mention user or team on GitHub by typing @ plus username or team name to trigger a notification.  
+--> no functionality in wiki
+
+#### emoji
+Write emoji by typing `:EMOJICODE:`  
+example: :+1: :shipit: (for more see http://www.webpagefx.com/tools/emoji-cheat-sheet/)
+
+#### Paragraphs and line breaks
+
+#### Ignoring Markdown formatting - Escaping
+Let's rename \*our-new-project\* to \*our-old-project\*.
 
 ## 2. Working with advanced formatting
 
-text 
 
 ### 2.1 Organizing information with tables
 
-text
+#### Creating a table
+With pipes | and hyphens -.
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+Cells can vary in width and do not need to be perfectly aligned within columns. 
+
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
+#### Formatting content within table
+| Left-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
 
 ### 2.2 Creating and highlighting code blocks
 
-text 
+#### Fenced code blocks
+You can create fenced code blocks by placing triple backticks ``` before and after the code block.
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
+
+#### Syntac highlighting
+```ruby
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
+```
 
 ### 2.3 Autolinked references and URLs
 
-text
+#### URLs
+GitHub automatically creates links from standard URLs. (or see
+[Basic writing and formatting syntax](https://github.com/MichaelaStauner/myproject/wiki/Writing-on-github#12-basic-writing-and-formatting-syntax))
 
 ## 3. Working with saved replies
 
