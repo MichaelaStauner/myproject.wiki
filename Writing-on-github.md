@@ -106,6 +106,11 @@ puts markdown.to_html
 GitHub automatically creates links from standard URLs. (or see
 [Basic writing and formatting syntax](https://github.com/MichaelaStauner/myproject/wiki/Writing-on-github#12-basic-writing-and-formatting-syntax))
 
+#### Issues and pull requests
+
+Issue URL: https://github.com/MichaelaStauner/myproject/issues/1
+converted short link: #1
+
 ## 3. Working with saved replies
 
 text 
