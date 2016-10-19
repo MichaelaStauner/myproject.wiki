@@ -108,12 +108,12 @@ GitHub automatically creates links from standard URLs. (or see
 
 #### Issues and pull requests
 
-Issue URL: https://github.com/MichaelaStauner/myproject/issues/1
-converted short link: #1
+Issue URL: https://github.com/MichaelaStauner/myproject/issues/1  
+converted short link: #1  --> not in wiki
 
 ## 3. Working with saved replies
 
-text 
+not intressting for wiki itself....
 
 ### 3.1 Creating a saved reply
 
