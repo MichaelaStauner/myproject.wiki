@@ -1,4 +1,4 @@
-# Wiki
+# Wiki - Home
 ## Welcome to the myproject wiki!
 
 ### Edit mode
