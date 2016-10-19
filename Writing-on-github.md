@@ -44,6 +44,10 @@ Use `git status` to list all new or modified files that haven't yet been committ
 - [x] checkbox 3
 - [ ] checkbox 4
 
+#### Mentionin users and teams
+mention user or team on GitHub by typing @ plus username or team name to trigger a notification:
+@miiichl
+
 ## 2. Working with advanced formatting
 
 text 
