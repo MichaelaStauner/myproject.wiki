@@ -17,15 +17,32 @@
 
 ## 1. Getting started with writing and formatting on GitHub
 
-text
 
 ### 1.1 About writing and formatting on GitHub
 
-text 
+Markdown is an easy-to-read, easy-to-write syntax for formatting plain text. (see also https://de.wikipedia.org/wiki/Markdown)  
+Interact with other users in pull requests, issues and wikis with @mentions, issue and PR reference and emoji
+
+####Text formatting toolbar
+Every comment field contains a text formatting toolbar, allowing you to format your text without learning Markdown syntax.
 
 ### 1.2 Basic writing and formatting syntax
 
-text 
+#### Headings 
+Add one to six # symbols before your heading text.
+
+#### Quoting text
+quote a text with >. So f.e.
+> Quoted text
+
+#### Quoting code with `
+Use `git status` to list all new or modified files that haven't yet been committed.
+
+#### Links and Lists and Task lists
+- [ ] checkbox 1
+- [ ] checkbox 2
+- [x] checkbox 3
+- [ ] checkbox 4
 
 ## 2. Working with advanced formatting
 
