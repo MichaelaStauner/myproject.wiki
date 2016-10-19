@@ -1,7 +1,6 @@
-test1
+[Home](https://github.com/MichaelaStauner/myproject/wiki)
 
-test 2
-* test2.1
-* test2.2
+Sidebar
+
 
 test3
