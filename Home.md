@@ -1,7 +1,7 @@
 # Wiki - Home
 ## Welcome to the myproject wiki!
 
-### Edit mode
+### Markup - Edit mode
 Default: open source Markup library to convert different formats into HTML (see https://github.com/github/markup) 
 
 Other options: RST, Textile, RDoc, Pod, Org-mode, Media Wiki, Creole, AsciiDoc
